@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030404">
+  <title>Zeitgeist Oracle</title>
+  <meta name="description" content="A crystal ball for the present. It does not predict the future. It dreams the present.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./oracle.css">
+<script>if(/[?&](still=1|bg=0)/.test(location.search))document.documentElement.dataset.bare=''</script>
+<style>
+.t{position:fixed;left:0;right:0;z-index:2;color:#d9d5c9;font:17px/1.55 ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,serif;text-align:center;pointer-events:none}
+.t>*{pointer-events:auto}#head{top:max(3.2vh,env(safe-area-inset-top))}#head h1{font-weight:400;font-size:clamp(28px,4.4vh,44px);line-height:1.1;margin:0}
+#foot{bottom:max(2.6vh,env(safe-area-inset-bottom));color:#a09c91}#foot p{margin:0}
+.t button,dialog button{background:none;border:0;color:#d9d5c9;font:inherit;padding:8px 14px;cursor:pointer;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#77736a}
+dialog{position:fixed;inset:0;margin:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:rgba(3,4,4,.88);color:#d9d5c9;font:19px/1.6 ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,serif;overflow:auto}
+dialog::backdrop{background:none}dialog>div{max-width:33em;margin:0 auto;padding:7vh 22px 12vh}dialog h2{font-weight:400;font-size:34px;line-height:1.2;margin:0 0 34px;text-wrap:balance;outline:0}dialog p{margin:0 0 20px}
+dialog nav{position:sticky;top:0;display:flex;justify-content:space-between;padding:max(8px,env(safe-area-inset-top)) 10px 8px;background:#030404}dialog article{margin-bottom:56px}
+dialog .s{color:#a09c91;font-size:16px}:focus-visible{outline:1px solid #d9d5c9;outline-offset:3px}
+@media(max-height:430px){#foot p{display:none}}
+:root[data-bare] .t{display:none}
+body:has(dialog[open]) .t{visibility:hidden}
+</style>
+</head>
+<body>
+  <img id="fallback" alt="Zeitgeist Oracle" hidden>
+  <canvas id="oracle" role="img" aria-label="Zeitgeist Oracle"></canvas>
+  <header class="t" id="head"><h1>Zeitgeist Oracle</h1></header>
+  <footer class="t" id="foot"><p>The state of the world, today</p><button id="open">About the ball</button></footer>
+  <dialog id="info" aria-labelledby="ttl">
+    <nav><button id="close">Back to the ball</button></nav>
+    <div><article><h2 id="ttl" tabindex="-1" autofocus>THE ZEITGEIST ORACLE MANIFESTO</h2>
+<p>We live in a world that has become increasingly difficult to interpret. Reality arrives through screens, filtered through algorithms, distorted by human intentions and machine hallucinations. Every morning brings another catastrophe, another fabricated image, another prediction of the end of the world. The internet produces more content than we could ever consume, let alone comprehend.</p>
+<p>We live in the age of post-truth, where emotions carry more weight than facts. An event does not need to have happened to produce real fear, anger or desire. A fabricated image can become a genuine memory. Fiction can shape reality before reality has a chance to contradict it.</p>
+<p>We no longer know what is real, and increasingly, we wonder whether knowing would change how we feel.</p>
+<p>Zeitgeist Oracle emerges from this condition.</p>
+<p>There is no desire to return to an imagined past, to the comfort of analogue objects, to a time when technology supposedly had less influence over our perception of the world. We have no interest in digital abstinence or the romanticisation of a pre-internet existence.</p>
+<p>We embrace the instability of the present. The contradictions, the uncertainty, the endless streams of synthetic images, the misinformation, the slop. They are part of the environment we inhabit.</p>
+<p>Divination has always been a way of navigating the unknown, of finding meaning in forces beyond our understanding or control. Today, these forces are technological as much as they are natural. Algorithms govern what we see. Invisible systems influence what we believe. Machines produce visions of things that have never existed.</p>
+<p>Perhaps the most appropriate response to this world is no longer an attempt to make sense of everything. Perhaps it is to develop a different relationship with uncertainty itself.</p>
+<p>To observe the world without demanding an explanation. To experience information as atmosphere. To allow data, fiction, collective anxieties and technological noise to dissolve into something that can be felt rather than understood.</p>
+<p>Zeitgeist Oracle is a crystal ball for the present. It absorbs the fragments of our collective consciousness and transforms them into a vision. It offers no interpretation, no explanation, no distinction between the real and the imagined.</p>
+<p>It does not predict the future. It dreams the present.</p>
+<p>We do not seek to restore a lost reality.</p>
+<p>We are learning to inhabit the one that is emerging.</p>
+    </article><p class="s">One ball for everyone. Every morning it gathers signals from the world: the Moon and the Sun, earthquakes, volcanoes, the price of Ethereum, the noise of the internet, and pure chance. Its new interior is made from them.</p>
+    <p class="s">The images are made by an AI model and code. Zeitgeist Oracle is part of Techno Witch, a project by Monika Zając.</p></div>
+  </dialog>
+  <script>
+  const d=document.querySelector('#info');document.querySelector('#open').onclick=()=>{d.showModal();d.scrollTop=0};document.querySelector('#close').onclick=()=>d.close();
+  </script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

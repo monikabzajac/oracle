@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "2026-12-22-116303",
+ "base": "",
+ "plates": {
+  "world": "world.webp",
+  "veil": "veil.webp"
+ },
+ "still": "still.webp",
+ "render": {
+  "seed": 1100467159,
+  "form": "swell",
+  "palette": [
+   "#15191B",
+   "#463C3B",
+   "#51739F",
+   "#B4B76C",
+   "#D7CEC0"
+  ],
+  "luminosity": 0.5497,
+  "density": 0.4515,
+  "fracture": 0.3215,
+  "heat": 0.2243,
+  "pulse": 0.2288,
+  "depth": 0.3504,
+  "clarity": 0.6875,
+  "fog": 0.2852,
+  "turbulence": 0.1855,
+  "contrast": 0.5463
+ }
+}
