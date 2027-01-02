@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "id": "2027-01-02-7c163b",
+ "files": {
+  "small": {
+   "file": "small.webp",
+   "width": 510,
+   "height": 510,
+   "transparent": false,
+   "bytes": 14332
+  },
+  "medium": {
+   "file": "medium.webp",
+   "width": 1092,
+   "height": 510,
+   "transparent": false,
+   "bytes": 15028
+  },
+  "large": {
+   "file": "large.webp",
+   "width": 1092,
+   "height": 1146,
+   "transparent": false,
+   "bytes": 39032
+  },
+  "ipad-xl": {
+   "file": "ipad-xl.webp",
+   "width": 1430,
+   "height": 690,
+   "transparent": false,
+   "bytes": 22854
+  },
+  "circle": {
+   "file": "circle.png",
+   "width": 228,
+   "height": 228,
+   "transparent": true,
+   "bytes": 62851
+  },
+  "android-2x2": {
+   "file": "android-2x2.webp",
+   "width": 660,
+   "height": 660,
+   "transparent": true,
+   "bytes": 30238
+  },
+  "android-4x2": {
+   "file": "android-4x2.webp",
+   "width": 1080,
+   "height": 540,
+   "transparent": false,
+   "bytes": 16596
+  },
+  "android-4x4": {
+   "file": "android-4x4.webp",
+   "width": 1080,
+   "height": 1080,
+   "transparent": false,
+   "bytes": 38910
+  },
+  "social": {
+   "file": "social.webp",
+   "width": 1200,
+   "height": 630,
+   "transparent": false,
+   "bytes": 18392
+  },
+  "wallpaper-phone": {
+   "file": "wallpaper-phone.webp",
+   "width": 1440,
+   "height": 3120,
+   "transparent": false,
+   "bytes": 56266
+  }
+ }
+}
